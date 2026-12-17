@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#b9f0f8">
+    <title>Happy Birthday Stephen! 🩵</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <!-- WELCOME PAGE -->
+    <section id="welcome" class="page active">
+        <div class="welcome-box">
+
+            <div class="small-heart">♡</div>
+
+            <p class="subheading">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+
+            <h1>
+                Happy Birthday,<br>
+                <span>Stephen!</span>
+            </h1>
+
+            <p class="welcome-text">
+                Today is all about you. I made something special
+                just for you, my favorite person. 🩵
+            </p>
+
+            <div class="cake">🎂</div>
+
+            <button class="main-btn" onclick="showPage('categories')">
+                Happy Birthday, Stephen! ♡
+            </button>
+
+            <p class="bottom-note">Made with love, just for you.</p>
+
+        </div>
+    </section>
+
+
+    <!-- CATEGORY PAGE -->
+    <section id="categories" class="page">
+        <div class="section-container">
+
+            <p class="subheading">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1 class="section-title">Choose your surprise ♡</h1>
+
+            <p class="description">
+                Three little things, all made with love.
+            </p>
+
+            <div class="category-container">
+
+                <div class="category-card" onclick="showPage('pictures')">
+                    <div class="category-icon">📸</div>
+                    <h2>Our Pictures</h2>
+                    <p>Little memories of us</p>
+                    <span>Open gallery →</span>
+                </div>
+
+                <div class="category-card" onclick="showPage('message')">
+                    <div class="category-icon">💌</div>
+                    <h2>A Message For You</h2>
+                    <p>Words straight from my heart</p>
+                    <span>Read my letter →</span>
+                </div>
+
+                <div class="category-card" onclick="showPage('song')">
+                    <div class="category-icon">🎵</div>
+                    <h2>Our Song</h2>
+                    <p>A song that reminds me of you</p>
+                    <span>Listen here →</span>
+                </div>
+
+            </div>
+
+            <button class="back-btn" onclick="showPage('welcome')">
+                ← Back to beginning
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- PICTURES PAGE -->
+    <section id="pictures" class="page">
+        <div class="content-box">
+
+            <p class="subheading">OUR LITTLE MEMORIES</p>
+
+            <h1 class="section-title">
+                Every picture tells a story ♡
+            </h1>
+
+            <p class="description">
+                A collection of moments I want to keep forever.
+            </p>
+
+            <div class="photo-frame">
+
+                <!-- CHANGE YOUR PICTURES HERE -->
+
+                <img class="gallery-photo active-photo"
+                     src="c:\Users\HP\Downloads\368fe1be-c586-40ec-ab2b-f76534170026.jpg"
+                     alt="Our first memory"
+                     data-caption="A beautiful memory ♡">
+
+                <img class="gallery-photo"
+                     src="c:\Users\HP\Downloads\ae4d5557-962e-4683-b8c0-4cbde9d1ed91.jpg"
+                     alt="Our second memory"
+                     data-caption="Moments worth keeping ♡">
+
+                <img class="gallery-photo"
+                     src="c:\Users\HP\Downloads\f957508d-281a-4565-87dc-c0e0a6058ddb.jpg"
+                     alt="Our third memory"
+                     data-caption="My favorite kind of happiness">
+
+                <img class="gallery-photo"
+                     src="c:\Users\HP\Downloads\7062933d-bd3d-4098-bb09-6d86c52d45ec.jpg"
+                     alt="Our fourth memory"
+                     data-caption="You make life beautiful ♡">
+
+                <img class="gallery-photo"
+                     src="c:\Users\HP\Downloads\99649fc6-53bd-4e0b-b67a-7eb3ad1ad275.jpg"
+                     alt="Our fifth memory"
+                     data-caption="More memories with you!">
+
+                <div class="photo-caption" id="photoCaption">
+                    A beautiful memory ♡
+                </div>
+
+            </div>
+
+            <div class="gallery-controls">
+
+                <button onclick="previousPhoto()" aria-label="Previous picture">
+                    ❮
+                </button>
+
+                <span id="photoCount">1 / 5</span>
+
+                <button onclick="nextPhoto()" aria-label="Next picture">
+                    ❯
+                </button>
+
+            </div>
+
+            <p class="description">
+                Every moment with you is worth remembering.
+            </p>
+
+            <button class="back-btn" onclick="showPage('categories')">
+                ← Back to surprises
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- MESSAGE PAGE -->
+    <section id="message" class="page">
+        <div class="letter-container">
+
+            <p class="subheading">A LETTER FROM MY HEART</p>
+
+            <h1 class="section-title">For my Stephen ♡</h1>
+
+            <div class="letter">
+
+                <div class="letter-heart">♡</div>
+
+                <h2>Happy 19th Birthday, Asawa Ko!</h2>
+
+                <p>Happy birthday, Stephen!</p>
+
+                <p>
+                    First of all, thank you for your life. You are the most handsome and hardworking guy that I know. Thank you to your mom and dad for bringing you into this world. Even though we are not with you today, I hope you enjoy your special day.
+                </p>
+
+                <p>
+                    I wanna say that I'm so proud of you for getting so close to the finish line. You're so close but yet so far, but I want you to see yourself reaching that finish line. I believe in you, and I know you can do it!
+                </p>
+
+                <p>
+                    Also, I want to say that you are my biggest plot twist in this 2026. Thank you for pursuing me and thank you for the love that you always give me. I'm so blessed that God gave you to me, and now you are coloring my white and dark life.
+                </p>
+
+                <p>
+                    I'm so happy to be your pahinga whenever you're tired. Also, thank you for being you. Salamat kasi pinakita mo sa akin yung tunay na ikaw. Please, ingatan mo ang sarili mo.
+                </p>
+
+                <p>
+                    Kahit na ipakita mo sa akin yung worst side mo, I will love you as a whole. I love your smile, laugh, pikon side, sassy side, cute random thoughts. I love everything about you. Especially, I love your humor, but I love hu-mor hihi.
+                </p>
+
+                <p>
+                    I just thought about this: this is your first birthday with me! I hope that many more birthdays of yours and mine will come, and that we will always be together.
+                </p>
+
+                <p>
+                    Please always remember that I am here for you and always ready to listen to your problems. Don't hesitate to tell me your problems, whether big or small.
+                </p>
+
+                <p>
+                    Thank you for the genuine love that you always show me. You never invalidate my feelings, and thank you for your patience, lalo na kapag may period ako.
+                </p>
+
+                <p>
+                    Thank you for your presence. When I am with you, everything seems to stop, and my mind feels so peaceful.
+                </p>
+
+                <p>
+                    Also, when I am with you, I don't mind being exposed.
+                </p>
+
+                <p>
+                    Again, Happy 19th Birthday, asawa ko, babi, jagiya, and aking sinta.
+                </p>
+
+                <p class="final-message">
+                    I love you so much, babi. You are my irreplaceable person. 🩵
+                </p>
+
+                <div class="signature">
+                    Forever cheering for you,<br>
+                    <span>- Your pretty baby</span>
+                </div>
+
+            </div>
+
+            <button class="back-btn" onclick="showPage('categories')">
+                ← Back to surprises
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- SONG PAGE -->
+    <section id="song" class="page">
+        <div class="song-container">
+
+            <p class="subheading">A SONG DEDICATED TO YOU</p>
+
+            <h1 class="section-title">Our Little Melody ♡</h1>
+
+            <div class="music-card">
+
+                <div class="music-art">
+                    <div class="music-disc">♫</div>
+                </div>
+
+                <p class="music-label">
+                    A SPECIAL SONG FOR STEPHEN
+                </p>
+
+                <h2>It's Not Living (If It's Not With You)</h2>
+
+                <p class="description">
+                    A melody that reminds me of you.
+                </p>
+
+                <div class="music-decoration">🩵 ♡ 🩵</div>
+
+                <a class="main-btn song-btn"
+                   href="https://youtu.be/XunyxruHUOs?si=BDq0DwgvYk-cOc2z"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    ▶ Listen to Our Song
+
+                </a>
+
+                <p class="song-note">
+                    I hope this song reminds you that you're someone
+                    I never want to lose.
+                </p>
+
+            </div>
+
+            <button class="back-btn" onclick="showPage('categories')">
+                ← Back to surprises
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made with ♡ for my baby | 2026</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
